@@ -211,3 +211,5 @@ __marimo__/
 
 # ChromaDB
 chroma_db/
+
+.DS_Store
